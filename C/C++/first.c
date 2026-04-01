@@ -4,4 +4,4 @@ int main(){
     scanf("%d",&a);
     printf("hello world %d",a);
     return 0;
-   
+}
